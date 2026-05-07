@@ -1,0 +1,169 @@
+{
+  "selected_model": "hist_gradient_boosting_weighted",
+  "threshold": 0.03,
+  "features": [
+    "age",
+    "hypertension",
+    "heart_disease",
+    "avg_glucose_level",
+    "bmi",
+    "gender",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "smoking_status"
+  ],
+  "numeric_features": [
+    "age",
+    "hypertension",
+    "heart_disease",
+    "avg_glucose_level",
+    "bmi"
+  ],
+  "categorical_features": [
+    "gender",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "smoking_status"
+  ],
+  "categories": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "ever_married": [
+      "No",
+      "Yes"
+    ],
+    "work_type": [
+      "Govt_job",
+      "Never_worked",
+      "Private",
+      "Self-employed",
+      "children"
+    ],
+    "Residence_type": [
+      "Rural",
+      "Urban"
+    ],
+    "smoking_status": [
+      "Unknown",
+      "formerly smoked",
+      "never smoked",
+      "smokes"
+    ]
+  },
+  "dataset_rows": 5110,
+  "dataset_columns": 11,
+  "stroke_prevalence": 0.0487279843444227,
+  "validation_metrics": {
+    "roc_auc": 0.7831173639392817,
+    "average_precision": 0.15458577602229875,
+    "brier_score": 0.044850532056993346,
+    "accuracy": 0.6675358539765319,
+    "balanced_accuracy": 0.7355423917067753,
+    "precision": 0.1079136690647482,
+    "recall": 0.8108108108108109,
+    "f1": 0.19047619047619047,
+    "f2": 0.352112676056338,
+    "threshold": 0.03
+  },
+  "test_metrics": {
+    "roc_auc": 0.8372824879674196,
+    "average_precision": 0.24155832250575224,
+    "brier_score": 0.04080128836179053,
+    "accuracy": 0.7105606258148631,
+    "balanced_accuracy": 0.7709737134394669,
+    "precision": 0.12550607287449392,
+    "recall": 0.8378378378378378,
+    "f1": 0.21830985915492956,
+    "f2": 0.3924050632911392,
+    "threshold": 0.03
+  },
+  "model_comparison": [
+    {
+      "model": "hist_gradient_boosting_weighted",
+      "roc_auc": 0.7831173639392817,
+      "average_precision": 0.15458577602229875,
+      "brier_score": 0.044850532056993346,
+      "accuracy": 0.6675358539765319,
+      "balanced_accuracy": 0.7355423917067753,
+      "precision": 0.1079136690647482,
+      "recall": 0.8108108108108109,
+      "f1": 0.19047619047619047,
+      "f2": 0.352112676056338,
+      "threshold": 0.03
+    },
+    {
+      "model": "logistic_regression_balanced",
+      "roc_auc": 0.8016660496112551,
+      "average_precision": 0.14930630883713514,
+      "brier_score": 0.1830293383885094,
+      "accuracy": 0.7926988265971316,
+      "balanced_accuracy": 0.7371529063309885,
+      "precision": 0.14534883720930233,
+      "recall": 0.6756756756756757,
+      "f1": 0.23923444976076555,
+      "f2": 0.390625,
+      "threshold": 0.62
+    },
+    {
+      "model": "random_forest_balanced",
+      "roc_auc": 0.7817845242502777,
+      "average_precision": 0.11682381489405821,
+      "brier_score": 0.06957783862133486,
+      "accuracy": 0.7509778357235984,
+      "balanced_accuracy": 0.7408922621251388,
+      "precision": 0.12980769230769232,
+      "recall": 0.7297297297297297,
+      "f1": 0.22040816326530613,
+      "f2": 0.3792134831460674,
+      "threshold": 0.23
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "age",
+      "importance_mean": 0.44765915011239704,
+      "importance_std": 0.030172370051826162
+    },
+    {
+      "feature": "bmi",
+      "importance_mean": 0.2761705954837257,
+      "importance_std": 0.047212226249571776
+    },
+    {
+      "feature": "avg_glucose_level",
+      "importance_mean": 0.25476104335817273,
+      "importance_std": 0.032538328375689235
+    },
+    {
+      "feature": "smoking_status",
+      "importance_mean": 0.06712063918855256,
+      "importance_std": 0.019577810951651873
+    },
+    {
+      "feature": "work_type",
+      "importance_mean": 0.053534281419615866,
+      "importance_std": 0.03437679475114421
+    },
+    {
+      "feature": "hypertension",
+      "importance_mean": 0.045554936400071966,
+      "importance_std": 0.013543316316077489
+    },
+    {
+      "feature": "ever_married",
+      "importance_mean": 0.03730648631377507,
+      "importance_std": 0.02516875642046199
+    },
+    {
+      "feature": "heart_disease",
+      "importance_mean": 0.024004862456357256,
+      "importance_std": 0.008385196121147817
+    }
+  ],
+  "disclaimer": "Prototype screening model trained on tabular clinical data, not brain scan images. Not for diagnosis."
+}
